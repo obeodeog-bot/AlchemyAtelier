@@ -1,0 +1,30 @@
+# Unity 불필요 파일/폴더 무시
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+sysinfo.txt
+
+# 사용자 설정/IDE
+.vs/
+*.csproj
+*.sln
+*.user
+*.unityproj
+
+# OS 관련
+.DS_Store
+Thumbs.db
+
+# Unity Collaborate
+.collab/
+
+# 기타
+*.pidb
+*.booproj
+*.svd
+*.userprefs
+*.tmproj
