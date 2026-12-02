@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 792c12ad00461c644baf3d3db0595d93, type: 3}
+  m_Name: Dialogue_Fever
+  m_EditorClassIdentifier: 
+  npcName: Lily
+  npcPrefab: {fileID: 0}
+  day: 3
+  endingIfCompleted: 0
+  lines:
+  - speaker: Lily
+    text: Please help! My little brother is burning up!
+    choices: []
+  - speaker: Lily
+    text: He's had a high fever since last night. Could you make a fever reducer?
+    choices:
+    - text: Accept
+      nextIndex: -1
+      acceptQuest: 1
+      rejectQuest: 0
+    - text: Reject
+      nextIndex: -1
+      acceptQuest: 0
+      rejectQuest: 1
+  quest: {fileID: 0}
+  completeText: His fever is going down! I can't thank you enough.
+  missingText: You don't have the potion yet...

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 792c12ad00461c644baf3d3db0595d93, type: 3}
+  m_Name: Dialogue_Stomachache
+  m_EditorClassIdentifier: 
+  npcName: Bella
+  npcPrefab: {fileID: 9178890426487395753, guid: 700db6fa88577f74889fdd0d9506f1bf, type: 3}
+  day: 5
+  endingIfCompleted: 2
+  lines:
+  - speaker: Bella
+    text: ...Are you the alchemist everyone talks about?
+    choices: []
+  - speaker: Bella
+    text: My neighbor has been insulting me for weeks. I want him to feel a little
+      pain. Make me a stomachache potion.
+    choices:
+    - text: Accept
+      nextIndex: -1
+      acceptQuest: 1
+      rejectQuest: 0
+    - text: Reject
+      nextIndex: -1
+      acceptQuest: 0
+      rejectQuest: 1
+  quest: {fileID: 11400000, guid: 42adc1a2b321fd1408bd31ef91874b91, type: 2}
+  completeText: Perfect. He won't know what hit him. Here's your payment.
+  missingText: You don't have the potion yet...

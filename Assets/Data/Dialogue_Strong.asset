@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 792c12ad00461c644baf3d3db0595d93, type: 3}
+  m_Name: Dialogue_Strong
+  m_EditorClassIdentifier: 
+  npcName: Smith
+  npcPrefab: {fileID: 5492041542278839871, guid: c79fc16911a167d44ad1e95f726eb5f2, type: 3}
+  day: 4
+  endingIfCompleted: 1
+  lines:
+  - speaker: Smith
+    text: Morning. The harvest is almost here and I'm not as young as I used to be.
+    choices: []
+  - speaker: Smith
+    text: I need to carry heavy crates all week. Could you make a strength potion?
+    choices:
+    - text: Accept
+      nextIndex: -1
+      acceptQuest: 1
+      rejectQuest: 0
+    - text: Reject
+      nextIndex: -1
+      acceptQuest: 0
+      rejectQuest: 1
+  quest: {fileID: 11400000, guid: b069aaf7ca8fd7c43815e5a82370ae58, type: 2}
+  completeText: I feel like I could lift a cart! You're a lifesaver.
+  missingText: You don't have the potion yet...

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 792c12ad00461c644baf3d3db0595d93, type: 3}
+  m_Name: Dialogue_Small
+  m_EditorClassIdentifier: 
+  npcName: Rook
+  npcPrefab: {fileID: 5492041542278839871, guid: c79fc16911a167d44ad1e95f726eb5f2, type: 3}
+  day: 5
+  endingIfCompleted: 2
+  lines:
+  - speaker: Rook
+    text: Keep your voice down. I don't want anyone to hear this.
+    choices: []
+  - speaker: Rook
+    text: There's someone I want to cut down to size. Literally. Make me a shrinking
+      potion.
+    choices:
+    - text: Accept
+      nextIndex: -1
+      acceptQuest: 1
+      rejectQuest: 0
+    - text: Reject
+      nextIndex: -1
+      acceptQuest: 0
+      rejectQuest: 1
+  quest: {fileID: 11400000, guid: 066d3f19c91cd654fb6d11b1b0fdacfa, type: 2}
+  completeText: Excellent. This will teach him a lesson. Nice work.
+  missingText: You don't have the potion yet...

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 792c12ad00461c644baf3d3db0595d93, type: 3}
+  m_Name: Dialogue_EvilFinal
+  m_EditorClassIdentifier: 
+  npcName: The Shadow
+  npcPrefab: {fileID: 5922918233760719341, guid: abbfbfaea8ece7d479e6a34d4526ecc8, type: 3}
+  day: 0
+  endingIfCompleted: 2
+  lines:
+  - speaker: The Shadow
+    text: Your name is whispered in dark corners, alchemist.
+    choices: []
+  - speaker: The Shadow
+    text: I have done something I want forgotten. Make me a memory erasing potion,
+      and name your price.
+    choices:
+    - text: Accept
+      nextIndex: -1
+      acceptQuest: 1
+      rejectQuest: 0
+    - text: Reject
+      nextIndex: -1
+      acceptQuest: 0
+      rejectQuest: 1
+  quest: {fileID: 11400000, guid: 6199028a3edb0d345bbe610c06cfdf28, type: 2}
+  completeText: "With this, I\u2019ve finally... I\u2019ll definitely remember you."
+  missingText: I'm very disappointed that you made that choice. I thought you were
+    a smart person.

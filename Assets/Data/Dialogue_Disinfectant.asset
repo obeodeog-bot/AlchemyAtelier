@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 792c12ad00461c644baf3d3db0595d93, type: 3}
+  m_Name: Dialogue_Disinfectant
+  m_EditorClassIdentifier: 
+  npcName: Marcus
+  npcPrefab: {fileID: 9178890426487395753, guid: 700db6fa88577f74889fdd0d9506f1bf, type: 3}
+  day: 3
+  endingIfCompleted: 0
+  lines:
+  - speaker: Marcus
+    text: Afternoon. I took a nasty cut from a rusty blade.
+    choices: []
+  - speaker: Marcus
+    text: I'd like to clean it properly. Could you make a disinfectant?
+    choices:
+    - text: Accept
+      nextIndex: -1
+      acceptQuest: 1
+      rejectQuest: 0
+    - text: Reject
+      nextIndex: -1
+      acceptQuest: 0
+      rejectQuest: 1
+  quest: {fileID: 11400000, guid: d1588b560647c7e4ba7f13b706717c19, type: 2}
+  completeText: That should keep it from getting infected. Much obliged.
+  missingText: You don't have the disinfectant yet...

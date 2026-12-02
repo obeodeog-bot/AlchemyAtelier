@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 792c12ad00461c644baf3d3db0595d93, type: 3}
+  m_Name: Dialogue_Salve
+  m_EditorClassIdentifier: 
+  npcName: Jack
+  npcPrefab: {fileID: 9178890426487395753, guid: 700db6fa88577f74889fdd0d9506f1bf, type: 3}
+  day: 2
+  endingIfCompleted: 0
+  lines:
+  - speaker: Jack
+    text: Oh, thank goodness you're open! I burned my hand at the oven this morning.
+    choices: []
+  - speaker: Jack
+    text: It really stings. Could you make a salve for me?
+    choices:
+    - text: Accept
+      nextIndex: -1
+      acceptQuest: 1
+      rejectQuest: 0
+    - text: Reject
+      nextIndex: -1
+      acceptQuest: 0
+      rejectQuest: 1
+  quest: {fileID: 11400000, guid: 794d57400ce435144b81e17fdc0a90fe, type: 2}
+  completeText: That's so soothing. You've saved my bread-making week!
+  missingText: You don't have the salve yet...

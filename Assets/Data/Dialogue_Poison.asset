@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 792c12ad00461c644baf3d3db0595d93, type: 3}
+  m_Name: Dialogue_Poison
+  m_EditorClassIdentifier: 
+  npcName: Morgana
+  npcPrefab: {fileID: 5922918233760719341, guid: abbfbfaea8ece7d479e6a34d4526ecc8, type: 3}
+  day: 5
+  endingIfCompleted: 2
+  lines:
+  - speaker: Morgana
+    text: So you're the one who doesn't ask too many questions.
+    choices: []
+  - speaker: Morgana
+    text: I need something... permanent for a certain relative. Make me a poison.
+    choices:
+    - text: Accept
+      nextIndex: -1
+      acceptQuest: 1
+      rejectQuest: 0
+    - text: Reject
+      nextIndex: -1
+      acceptQuest: 0
+      rejectQuest: 1
+  quest: {fileID: 11400000, guid: e10f57661ab077f4aa8f3c8cfe93ec44, type: 2}
+  completeText: Quiet and clean. I'll remember your service.
+  missingText: You don't have the potion yet...

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 792c12ad00461c644baf3d3db0595d93, type: 3}
+  m_Name: Dialogue_GoodFinal
+  m_EditorClassIdentifier: 
+  npcName: Edwin
+  npcPrefab: {fileID: 5492041542278839871, guid: c79fc16911a167d44ad1e95f726eb5f2, type: 3}
+  day: 0
+  endingIfCompleted: 0
+  lines:
+  - speaker: Edwin
+    text: Alchemist, the whole village has gathered to speak of you.
+    choices: []
+  - speaker: Edwin
+    text: A deep exhaustion has fallen over our people. Will you brew an energy potion
+      for everyone?
+    choices:
+    - text: Accept
+      nextIndex: -1
+      acceptQuest: 1
+      rejectQuest: 0
+    - text: Reject
+      nextIndex: -1
+      acceptQuest: 0
+      rejectQuest: 1
+  quest: {fileID: 11400000, guid: e5cfc7c7892237b4c90e340cb5648233, type: 2}
+  completeText: Look, everyone is smiling again! You are the heart of this village.
+  missingText: I see... I understand. But I'm a little disappointed.
