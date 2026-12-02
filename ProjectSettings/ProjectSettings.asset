@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 28
-  productGUID: 8458b0b4e27b46f40933f3f02ba3fcd2
+  productGUID: 61875aeef386d3243bc8abf692b082f2
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: "\uC815\uB2F5\uC774\uB2E4\uC5F0\uAE08\uC220\uC0AC"
+  productName: My project
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -850,14 +850,14 @@ PlayerSettings:
   editorAssembliesCompatibilityLevel: 1
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: "\uC815\uB2F5\uC774\uB2E4\uC5F0\uAE08\uC220\uC0AC"
+  metroPackageName: My project
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: "\uC815\uB2F5\uC774\uB2E4\uC5F0\uAE08\uC220\uC0AC"
+  metroApplicationDescription: My project
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
@@ -928,10 +928,10 @@ PlayerSettings:
   captureStartupLogs: {}
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
-  cloudProjectId: 5e6cd85b-984e-4c8a-a34f-9a55965e6ffa
+  cloudProjectId: 3a623a06-a012-4b0d-acce-39de497d0138
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: "\uC815\uB2F5\uC774\uB2E4\uC5F0\uAE08\uC220\uC0AC"
+  projectName: My project 2026-11-19_17-08-09
   organizationId: jiwoo0721
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
