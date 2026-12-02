@@ -19,9 +19,10 @@ public class ShopManager : MonoBehaviour
     [SerializeField] private Transform slotParent;
     [SerializeField] private IngredientSlotUI slotPrefab;
 
-    [Header("Drop")]
-    [SerializeField] private Transform dropPoint;
-    [SerializeField] private float dropScatterRadius = 0.5f;
+    [Header("Owl")]
+    [SerializeField] private OwlDelivery owlPrefab;
+    [SerializeField] private Transform owlSpawnPoint;
+    [SerializeField] private Transform owlDeliveryPoint;
 
     private readonly List<IngredientSlotUI> slots = new List<IngredientSlotUI>();
     private bool isOpen;
@@ -38,15 +39,6 @@ public class ShopManager : MonoBehaviour
         CloseShop();
     }
 
-    private void Update()
-    {
-        if (Keyboard.current != null && Keyboard.current.qKey.wasPressedThisFrame)
-        {
-            if (isOpen) CloseShop();
-            else OpenShop();
-        }
-    }
-
     private void BuildSlots()
     {
         foreach (var data in ingredientDataList)
@@ -60,6 +52,7 @@ public class ShopManager : MonoBehaviour
 
     public void OpenShop()
     {
+        if (isOpen) return;
         isOpen = true;
         shopPanel.SetActive(true);
 
@@ -98,31 +91,33 @@ public class ShopManager : MonoBehaviour
 
         if (!PlayerWallet.Instance.TrySpend(total))
         {
-            Debug.Log("골드 부족으로 구매 실패");
             return;
         }
 
-        SpawnPurchasedItems();
+        SFXManager.Instance.Play(SFXType.ShopPurchaseComplete);
+        List<PurchaseOrderItem> order = BuildOrder();
+        SpawnOwl(order);
+
         ResetAllSlots();
         RecalculateTotal();
         CloseShop();
     }
 
-    private void SpawnPurchasedItems()
+    private List<PurchaseOrderItem> BuildOrder()
     {
-        foreach (var slot in slots)
+        var order = new List<PurchaseOrderItem>();
+        foreach(var slot in slots)
         {
-            if (slot.Quantity <= 0 || slot.Data.dropPrefab == null) continue;
-
-            for(int i = 0; i<slot.Quantity; i++)
-            {
-                Vector3 offset = new Vector3(
-                    Random.Range(-dropScatterRadius, dropScatterRadius), 0f,
-                    Random.Range(-dropScatterRadius, dropScatterRadius));
-
-                Instantiate(slot.Data.dropPrefab, dropPoint.position + offset, Quaternion.identity);
-            }
+            if (slot.Quantity > 0)
+                order.Add(new PurchaseOrderItem(slot.Data, slot.Quantity));
         }
+        return order;
+    }
+
+    private void SpawnOwl(List<PurchaseOrderItem> order)
+    {
+        OwlDelivery owl = Instantiate(owlPrefab, owlSpawnPoint.position, Quaternion.identity);
+        owl.Init(owlSpawnPoint.position, owlDeliveryPoint.position, order);
     }
 
     private void ResetAllSlots()
@@ -130,4 +125,5 @@ public class ShopManager : MonoBehaviour
         foreach (var slot in slots)
             slot.ResetQuantity();
     }
+
 }

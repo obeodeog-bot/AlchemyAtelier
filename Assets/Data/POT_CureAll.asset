@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 573827d144656fd4e81a28ab11d7c424, type: 3}
+  m_Name: POT_CureAll
+  m_EditorClassIdentifier: 
+  potionName: Cure All
+  requiredIngredients:
+  - {fileID: 11400000, guid: 3c6f7f38866bc7346a582df1f737f575, type: 2}
+  - {fileID: 11400000, guid: 95acebac3a8c7a84ab163c9e8a0784c2, type: 2}
+  - {fileID: 11400000, guid: 9a0308527999bc94883c606108604595, type: 2}
+  - {fileID: 11400000, guid: ec20e8e576b602f40b7e803a6a13f8cc, type: 2}
+  potionPrefab: {fileID: 3755476626635224001, guid: 251b49869b737f84ca9e517fee015c9d, type: 3}
+  potionColor: {r: 0.6679245, g: 0, b: 0, a: 0}
+  potionIllustration: {fileID: -63503286, guid: f839c64f08fa5784c8badf34d4aaa62e, type: 3}
+  sellPrice: 55

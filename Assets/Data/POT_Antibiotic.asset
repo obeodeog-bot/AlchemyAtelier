@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 573827d144656fd4e81a28ab11d7c424, type: 3}
+  m_Name: POT_Antibiotic
+  m_EditorClassIdentifier: 
+  potionName: Antibiotic
+  requiredIngredients:
+  - {fileID: 11400000, guid: 4484d70f19475e646a531625942807a5, type: 2}
+  - {fileID: 11400000, guid: b8bb1ccf219b3d74aa9e999b3325ed09, type: 2}
+  - {fileID: 11400000, guid: 5b40748f20f63e94d91fcfac6fca5e00, type: 2}
+  potionPrefab: {fileID: 8429814989803826710, guid: f71309df9c487b9428ce75b6711a1bfe, type: 3}
+  potionColor: {r: 0.16226411, g: 0.13317902, b: 0.15339462, a: 0}
+  potionIllustration: {fileID: 708536885, guid: f839c64f08fa5784c8badf34d4aaa62e, type: 3}
+  sellPrice: 50

@@ -56,6 +56,7 @@ public class IngredientSlotUI : MonoBehaviour
     {
         if (!IsUnlocked) return;
         Quantity++;
+        SFXManager.Instance.Play(SFXType.ButtonPlusMinus);
         UpdateDisplay();
         OnQuantityChanged?.Invoke();
     }
@@ -64,6 +65,7 @@ public class IngredientSlotUI : MonoBehaviour
     {
         if (!IsUnlocked || Quantity <= 0) return;
         Quantity--;
+        SFXManager.Instance.Play(SFXType.ButtonPlusMinus);
         UpdateDisplay();
         OnQuantityChanged?.Invoke();
     }
