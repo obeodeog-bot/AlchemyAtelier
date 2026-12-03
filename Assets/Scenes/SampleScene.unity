@@ -5062,7 +5062,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   dropZoneA: {fileID: 0}
-  interactRange: 3
+  interactRange: 4
   player: {fileID: 0}
   floatPoints:
   - {fileID: 1847265684}

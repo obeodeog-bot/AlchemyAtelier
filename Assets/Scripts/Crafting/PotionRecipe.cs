@@ -11,7 +11,7 @@ public class PotionRecipe : ScriptableObject
     public GameObject potionPrefab;
     public Color potionColor;
 
-    [Header("도감")]
+    [Header("Codex")]
     public Sprite potionIllustration;
     public int sellPrice;
 }
