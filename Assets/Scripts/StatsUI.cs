@@ -24,6 +24,6 @@ public class StatsUI : MonoBehaviour
         QuestData q = QuestManager.Instance.currentQuest;
         if (q != null) quest = q.title + " (Needs: " + q.potionName + ")";
 
-        text.text = "Day " + g.day + "\nGold " + g.gold + "\nReputation " + g.reputation + "\nQuest: " + quest;
+        text.text = "Day " + g.day + "  Gold " + g.gold + "  Reputation " + g.reputation + "  Quest: " + quest;
     }
 }
