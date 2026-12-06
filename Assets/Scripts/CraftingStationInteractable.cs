@@ -5,17 +5,21 @@ public class CraftingStationInteractable : MonoBehaviour, IInteractable
     [SerializeField] private CraftingStation station;
     private const int MinToStart = 3;
 
-    public bool CanInteract()
+    public bool CanInteract
     {
-        if (station == null) return false;
-        if (station.IsCrafting) return false;
-        return station.PlacedIngredients.Count >= MinToStart;
+        get
+        {
+            if (station == null) return false;
+            if (station.IsCrafting) return false;
+            return station.PlacedIngredients.Count >= MinToStart;
+        }
     }
-    public void Interact()
+
+    public string Prompt => "[E] 제조 시작";
+
+    public void Interact(GameObject who)
     {
-        if(station != null)
+        if (station != null)
             station.StartCraftingExternal();
     }
-    public string GetPromptText() => "[E] 제조 시작";
-    public Transform GetTransform() => transform;
 }

@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections;
 using System.Collections.Generic;
+using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.Rendering;
 
@@ -14,6 +15,9 @@ public class CraftingStation : MonoBehaviour
     [SerializeField] private Transform player;
 
     [SerializeField] private List<Transform> floatPoints;
+
+    [SerializeField] private CinemachineInputAxisController cameraInput;
+    [SerializeField] private PlayerMovement playerMovement;
 
     private readonly List<IngredientData> placedIngredients = new();
     private readonly List<GameObject> previewObjects = new();
@@ -68,6 +72,9 @@ public class CraftingStation : MonoBehaviour
     private void StartCrafting()
     {
         isCrafting = true;
+        CursorStateHelper.SetUIMode(true, cameraInput);
+        if (playerMovement != null)
+            playerMovement.CanMove = false;
         OnCraftingStarted?.Invoke();
     }
 
@@ -80,6 +87,9 @@ public class CraftingStation : MonoBehaviour
         previewObjects.Clear();
 
         isCrafting = false;
+        CursorStateHelper.SetUIMode(false, cameraInput);
+        if(playerMovement != null)
+            playerMovement.CanMove = true;
         OnIngredientChanged?.Invoke(placedIngredients);
     }
 

@@ -1,5 +1,6 @@
 ﻿using System.Collections.Generic;
 using TMPro;
+using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -18,6 +19,8 @@ public class PotionCodexUI : MonoBehaviour
     [SerializeField] private TMP_Text sellPriceText;
     [SerializeField] private Transform ingredientIconParent;
     [SerializeField] private Image ingredientIconPrefab;
+
+    [SerializeField] private CinemachineInputAxisController cameraInput;
 
     public bool IsOpen { get; private set; }
 
@@ -50,6 +53,7 @@ public class PotionCodexUI : MonoBehaviour
     {
         IsOpen = true;
         codexPanel.SetActive(true);
+        CursorStateHelper.SetUIMode(true);
 
         if (allRecipes.Count > 0)
             OnRecipeSelected(allRecipes[0]);
@@ -59,6 +63,7 @@ public class PotionCodexUI : MonoBehaviour
     {
         IsOpen = false;
         codexPanel.SetActive(false);
+        CursorStateHelper.SetUIMode(false);
     }
 
     private void OnRecipeSelected(PotionRecipe recipe)

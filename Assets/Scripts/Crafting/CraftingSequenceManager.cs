@@ -34,6 +34,8 @@ public class CraftingSequenceManager : MonoBehaviour
 
     private void HandleCraftingStarted()
     {
+        CursorStateHelper.SetUIMode(true);
+
         currentPlacedIngredients = new List<IngredientData>(station.PlacedIngredients);
         List<GameObject> existingPreviewObjects = new List<GameObject>(station.PreviewObjects);
 
@@ -68,6 +70,7 @@ public class CraftingSequenceManager : MonoBehaviour
             }
 
             station.ResetStation();
+            CursorStateHelper.SetUIMode(false);
         });
     }
 

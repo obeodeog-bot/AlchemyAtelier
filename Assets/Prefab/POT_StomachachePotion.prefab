@@ -66,7 +66,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -4059158843296146883, guid: 153c2339882d1b84d88e8f8f5289e8e0, type: 3}
       propertyPath: m_Name
-      value: POT_stomachache
+      value: POT_StomachachePotion
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -78,6 +78,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -4059158843296146883, guid: 153c2339882d1b84d88e8f8f5289e8e0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 757672922725770025}
+    - targetCorrespondingSourceObject: {fileID: -4059158843296146883, guid: 153c2339882d1b84d88e8f8f5289e8e0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -7342346381252928650}
   m_SourcePrefab: {fileID: -8670829309088485133, guid: 153c2339882d1b84d88e8f8f5289e8e0, type: 3}
 --- !u!1 &4020865971210154918 stripped
 GameObject:
@@ -112,10 +115,10 @@ Rigidbody:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4020865971210154918}
-  serializedVersion: 4
+  serializedVersion: 5
   m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -132,3 +135,17 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &-7342346381252928650
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4020865971210154918}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1dba33481632b6a46b7c3cdd752c795b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pickable
+  itemId: StomachachePotion
+  prompt: E

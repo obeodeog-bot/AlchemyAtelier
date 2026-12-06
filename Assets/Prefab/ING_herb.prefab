@@ -61,6 +61,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -82,9 +84,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &5366371422813839482
 GameObject:
@@ -98,6 +102,7 @@ GameObject:
   - component: {fileID: 9135188769196190171}
   - component: {fileID: 3323918417871711012}
   - component: {fileID: 3672298194232936655}
+  - component: {fileID: -5519171363389873650}
   m_Layer: 0
   m_Name: ING_herb
   m_TagString: Untagged
@@ -114,7 +119,7 @@ Transform:
   m_GameObject: {fileID: 5366371422813839482}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.942994, y: 2.978, z: -3.993649}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -151,10 +156,10 @@ Rigidbody:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5366371422813839482}
-  serializedVersion: 4
+  serializedVersion: 5
   m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
+  m_LinearDamping: 0
+  m_AngularDamping: 2
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -184,6 +189,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   data: {fileID: 11400000, guid: 9a0308527999bc94883c606108604595, type: 2}
+--- !u!114 &-5519171363389873650
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5366371422813839482}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1dba33481632b6a46b7c3cdd752c795b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pickable
+  itemId: herb
+  prompt: E
 --- !u!1 &7258865692763790302
 GameObject:
   m_ObjectHideFlags: 0
@@ -208,11 +227,11 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7258865692763790302}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.12211245, y: 0.16869356, z: 0.57351214, w: 0.7922846}
+  m_LocalRotation: {x: 0, y: 0, z: 0.5750053, w: 0.81814975}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.6, y: 0.6000001, z: 0.6}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 7450472677555367277}
   m_Father: {fileID: 7064040854667628078}
-  m_LocalEulerAnglesHint: {x: -22.767, y: 7.932, z: 70.2}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 70.2}

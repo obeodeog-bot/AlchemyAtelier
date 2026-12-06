@@ -1,5 +1,6 @@
 ﻿using System.Collections.Generic;
 using TMPro;
+using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -24,8 +25,11 @@ public class ShopManager : MonoBehaviour
     [SerializeField] private Transform owlSpawnPoint;
     [SerializeField] private Transform owlDeliveryPoint;
 
+    [SerializeField] private CinemachineInputAxisController cameraInput;
+
     private readonly List<IngredientSlotUI> slots = new List<IngredientSlotUI>();
     private bool isOpen;
+    public bool IsOpen => isOpen;
 
     private void Awake()
     {
@@ -56,6 +60,10 @@ public class ShopManager : MonoBehaviour
         isOpen = true;
         shopPanel.SetActive(true);
 
+        CursorStateHelper.SetUIMode(true);
+
+        //CursorStateHelper.SetUIMode(true, cameraInput);
+
         foreach (var slot in slots)
             slot.RefreshLockState(PlayerLevel.Instance.CurrentLevel);
 
@@ -66,6 +74,8 @@ public class ShopManager : MonoBehaviour
     {
         isOpen = false;
         shopPanel.SetActive(false);
+        CursorStateHelper.SetUIMode(false);
+        CursorStateHelper.SetUIMode(false, cameraInput);
     }
     private void RecalculateTotal()
     {
