@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 573827d144656fd4e81a28ab11d7c424, type: 3}
+  m_Name: POT_TransformationPotion
+  m_EditorClassIdentifier: 
+  potionName: Transformation Potion
+  requiredIngredients:
+  - {fileID: 11400000, guid: 949e04db01d598c46901604dc88e7a58, type: 2}
+  - {fileID: 11400000, guid: b8bb1ccf219b3d74aa9e999b3325ed09, type: 2}
+  - {fileID: 11400000, guid: 392babef32c0d2a4c8ff3080c03efe4f, type: 2}
+  - {fileID: 11400000, guid: ec20e8e576b602f40b7e803a6a13f8cc, type: 2}
+  potionPrefab: {fileID: 840251214102116371, guid: fa4624208d95d824ab44bfc5cf85eb51, type: 3}
+  potionColor: {r: 0.3056603, g: 0.11476676, b: 0.20426531, a: 0}
+  potionIllustration: {fileID: 1009115103, guid: f839c64f08fa5784c8badf34d4aaa62e, type: 3}
+  sellPrice: 90

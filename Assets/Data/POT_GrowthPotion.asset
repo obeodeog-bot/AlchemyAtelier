@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 573827d144656fd4e81a28ab11d7c424, type: 3}
+  m_Name: POT_GrowthPotion
+  m_EditorClassIdentifier: 
+  potionName: Growth Potion
+  requiredIngredients:
+  - {fileID: 11400000, guid: 8db29581bc994c24d957ac46caa045bc, type: 2}
+  - {fileID: 11400000, guid: 3c6f7f38866bc7346a582df1f737f575, type: 2}
+  - {fileID: 11400000, guid: ec20e8e576b602f40b7e803a6a13f8cc, type: 2}
+  potionPrefab: {fileID: 5780340148175256463, guid: d85fa9f91ba600f4e8438a1f6fbe9968, type: 3}
+  potionColor: {r: 0.0799074, g: 0.18857856, b: 0.4867924, a: 0}
+  potionIllustration: {fileID: -940955536, guid: f839c64f08fa5784c8badf34d4aaa62e, type: 3}
+  sellPrice: 50

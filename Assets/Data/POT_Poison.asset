@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 573827d144656fd4e81a28ab11d7c424, type: 3}
+  m_Name: POT_Poison
+  m_EditorClassIdentifier: 
+  potionName: Poison
+  requiredIngredients:
+  - {fileID: 11400000, guid: 949e04db01d598c46901604dc88e7a58, type: 2}
+  - {fileID: 11400000, guid: b8bb1ccf219b3d74aa9e999b3325ed09, type: 2}
+  - {fileID: 11400000, guid: 4484d70f19475e646a531625942807a5, type: 2}
+  potionPrefab: {fileID: 4139003346041712062, guid: c37a69c80e9f2f44398d05af66498f49, type: 3}
+  potionColor: {r: 0.06793864, g: 0.19245279, b: 0.035948712, a: 0}
+  potionIllustration: {fileID: 171946057, guid: f839c64f08fa5784c8badf34d4aaa62e, type: 3}
+  sellPrice: 70
