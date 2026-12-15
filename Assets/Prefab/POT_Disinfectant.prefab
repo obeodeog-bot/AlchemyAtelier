@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: POT_Disinfectant
       objectReference: {fileID: 0}
+    - target: {fileID: 8128668236925612103, guid: 0fcf72f5589f87747b5e8394a17fc0ab, type: 3}
+      propertyPath: m_TagString
+      value: Potion
+      objectReference: {fileID: 0}
     - target: {fileID: 8897093224900880590, guid: 0fcf72f5589f87747b5e8394a17fc0ab, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -149,3 +153,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Pickable
   itemId: Disinfectant
   prompt: E
+  holdPrompt: '[Hold E] Down'

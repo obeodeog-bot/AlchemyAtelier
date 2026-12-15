@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 92e9f55d41cd9d3478f0ea53739edc4c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - defaultNpcPrefab: {fileID: 5492041542278839871, guid: c79fc16911a167d44ad1e95f726eb5f2, type: 3}
+  - goodSpecial: {fileID: 11400000, guid: b059c54f82d42d9419a4d5d8515fa727, type: 2}
+  - evilSpecial: {fileID: 11400000, guid: c01aeb67fe882a646a0ff2aa592e4505, type: 2}
+  - entrance: {instanceID: 0}
+  - counter: {instanceID: 0}
+  - exit: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

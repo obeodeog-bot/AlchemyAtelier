@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 6305837345505967341}
   m_Layer: 0
   m_Name: POT_FeverReducer
-  m_TagString: Untagged
+  m_TagString: Potion
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -97,6 +97,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Pickable
   itemId: FeverReducer
   prompt: E
+  holdPrompt: '[Hold E] Down'
 --- !u!1001 &3688240665852482663
 PrefabInstance:
   m_ObjectHideFlags: 0

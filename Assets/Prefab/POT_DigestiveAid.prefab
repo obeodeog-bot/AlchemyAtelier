@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: POT_DigestiveAid
       objectReference: {fileID: 0}
+    - target: {fileID: -6689036041284674117, guid: 3b31344e449310641812766ea9b27f3a, type: 3}
+      propertyPath: m_TagString
+      value: Potion
+      objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3b31344e449310641812766ea9b27f3a, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.2
@@ -165,3 +169,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Pickable
   itemId: DigestiveAid
   prompt: E
+  holdPrompt: '[Hold E] Down'

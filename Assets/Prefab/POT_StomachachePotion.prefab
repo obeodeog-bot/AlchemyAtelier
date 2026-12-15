@@ -68,6 +68,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: POT_StomachachePotion
       objectReference: {fileID: 0}
+    - target: {fileID: -4059158843296146883, guid: 153c2339882d1b84d88e8f8f5289e8e0, type: 3}
+      propertyPath: m_TagString
+      value: Potion
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -149,3 +153,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Pickable
   itemId: StomachachePotion
   prompt: E
+  holdPrompt: '[Hold E] Down'

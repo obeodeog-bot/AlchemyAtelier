@@ -5,33 +5,35 @@ public class PlayerLevel : MonoBehaviour
 {
     public static PlayerLevel Instance { get; private set; }
 
-    [SerializeField] private int startingLevel = 1;
-    [SerializeField] private int maxLevel = 5;
-
-    public int CurrentLevel { get; private set; }
-
+    public int CurrentLevel => GameManager.Instance != null ? GameManager.Instance.day : 1;
     public event Action<int> OnLevelChanged;
 
     private void Awake()
     {
-        if(Instance != null && Instance != this)
+        if (Instance != null && Instance != this)
         {
             Destroy(gameObject);
             return;
         }
         Instance = this;
-        DontDestroyOnLoad(gameObject);
-
-        CurrentLevel = startingLevel;
     }
 
     private void Start()
     {
+        if (GameManager.Instance != null)
+            GameManager.Instance.OnStatsChanged += HandleStatsChanged;
+
         OnLevelChanged?.Invoke(CurrentLevel);
     }
-    public void LevelUp(int amount = 1)
+
+    private void OnDestroy()
     {
-        CurrentLevel = Mathf.Min(CurrentLevel + amount, maxLevel);
+        if (GameManager.Instance != null)
+            GameManager.Instance.OnStatsChanged -= HandleStatsChanged;
+    }
+
+    private void HandleStatsChanged()
+    {
         OnLevelChanged?.Invoke(CurrentLevel);
     }
 
@@ -39,7 +41,4 @@ public class PlayerLevel : MonoBehaviour
     {
         return CurrentLevel >= requiredLevel;
     }
-
-    [ContextMenu("Level Up (Test)")]
-    private void DebugLevelUp() => LevelUp();
 }

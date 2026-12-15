@@ -125,7 +125,7 @@ GameObject:
   - component: {fileID: 4658325250971466413}
   m_Layer: 0
   m_Name: POT_GrowthPotion
-  m_TagString: Untagged
+  m_TagString: Potion
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -187,3 +187,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Pickable
   itemId: GrowthPotion
   prompt: E
+  holdPrompt: '[Hold E] Down'

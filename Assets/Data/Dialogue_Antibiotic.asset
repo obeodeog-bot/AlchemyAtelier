@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Dialogue_Antibiotic
   m_EditorClassIdentifier: 
   npcName: Clara
-  npcPrefab: {fileID: 0}
+  npcPrefab: {fileID: 5492041542278839871, guid: c79fc16911a167d44ad1e95f726eb5f2, type: 3}
   day: 3
   endingIfCompleted: 0
   lines:

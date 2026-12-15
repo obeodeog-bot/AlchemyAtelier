@@ -5,8 +5,8 @@ public class PlayerWallet : MonoBehaviour
 {
     public static PlayerWallet Instance { get; private set; }
 
-    [SerializeField] private int startingGold = 1000;
-    public int gold { get; private set; }
+    public int Gold => GameManager.Instance != null ? GameManager.Instance.gold : 0;
+    public int gold => Gold;
     public event Action<int> OnGoldChanged;
 
     private void Awake()
@@ -17,42 +17,53 @@ public class PlayerWallet : MonoBehaviour
             return;
         }
         Instance = this;
-        DontDestroyOnLoad(gameObject);
-
-        gold = startingGold;
     }
 
     private void Start()
     {
-        OnGoldChanged?.Invoke(gold);
+        if (GameManager.Instance != null)
+            GameManager.Instance.OnStatsChanged += HandleStatsChanged;
+
+        OnGoldChanged?.Invoke(Gold);
+    }
+
+    private void OnDestroy()
+    {
+        if (GameManager.Instance != null)
+            GameManager.Instance.OnStatsChanged -= HandleStatsChanged;
+    }
+
+    private void HandleStatsChanged()
+    {
+        OnGoldChanged?.Invoke(Gold);
     }
 
     public bool TrySpend(int amount)
     {
-        if(amount < 0)
+        if (amount < 0)
         {
-            Debug.LogWarning("TrySpend: 음수 금액 요청");
-            return false;
-        }
-        if(gold < amount)
-        {
-            Debug.Log("자본 부족");
             return false;
         }
 
-        gold -= amount;
-        OnGoldChanged?.Invoke(gold);
+        if (GameManager.Instance == null)
+        {
+            Debug.LogWarning("GameManager.Instance가 없습니다");
+            return false;
+        }
+
+        if (GameManager.Instance.gold < amount)
+        {
+            return false;
+        }
+
+        GameManager.Instance.ApplyChange(-amount, 0);
         return true;
     }
 
     public void AddGold(int amount)
     {
-        if (amount < 0) return;
-        gold += amount;
-        OnGoldChanged?.Invoke(gold);
+        if (amount < 0 || GameManager.Instance == null) return;
+        GameManager.Instance.ApplyChange(amount, 0);
     }
-
-    [ContextMenu("Add 100 Gold(Test)")]
-    private void DebugAddGold() => AddGold(100);
 
 }

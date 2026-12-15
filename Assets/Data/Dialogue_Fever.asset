@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Dialogue_Fever
   m_EditorClassIdentifier: 
   npcName: Lily
-  npcPrefab: {fileID: 0}
+  npcPrefab: {fileID: 5492041542278839871, guid: c79fc16911a167d44ad1e95f726eb5f2, type: 3}
   day: 3
   endingIfCompleted: 0
   lines:
@@ -31,6 +31,6 @@ MonoBehaviour:
       nextIndex: -1
       acceptQuest: 0
       rejectQuest: 1
-  quest: {fileID: 0}
+  quest: {fileID: 11400000, guid: b5414cd3d7390184891eecc2ec5fa714, type: 2}
   completeText: His fever is going down! I can't thank you enough.
   missingText: You don't have the potion yet...

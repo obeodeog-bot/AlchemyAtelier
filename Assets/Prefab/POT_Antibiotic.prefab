@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: POT_Antibiotic
       objectReference: {fileID: 0}
+    - target: {fileID: -6689036041284674117, guid: ba399d3b8bca0864a8d2fc048159e2c3, type: 3}
+      propertyPath: m_TagString
+      value: Potion
+      objectReference: {fileID: 0}
     - target: {fileID: -2559305121104177558, guid: ba399d3b8bca0864a8d2fc048159e2c3, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.11
@@ -213,3 +217,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Pickable
   itemId: Antibiotic
   prompt: E
+  holdPrompt: '[Hold E] Down'
